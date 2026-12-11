@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Inicio</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Barra superior -->
+    <header class="top-bar">
+      <div class="top-left">
+        <span class="menu-icon" aria-label="Menú">&#9776;</span>
+        <span class="brand-title">Conecta Empleo</span>
+      </div>
+      <div class="top-right">
+        <span class="icon-btn" aria-label="Usuario">&#128100;</span>
+        <span class="icon-btn" aria-label="Notificaciones">&#128276;</span>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- Saludo -->
+      <h1 class="greeting">Hola, Albert</h1>
+
+      <!-- Asistente de IA -->
+      <section class="ai-box" aria-label="Asistente de IA">
+        <span class="ai-label">Asistente de IA</span>
+        <input type="text" class="ai-input" placeholder="¿Qué buscas?" aria-label="¿Qué buscas?">
+      </section>
+
+      <!-- Filtros -->
+      <section class="filters-section">
+        <div class="filters-row">
+          <span class="filters-title">Filtros:</span>
+          <span class="chip">Análisis de datos <button type="button" class="chip-close">&times;</button></span>
+        </div>
+        <div class="filters-row indent-filters">
+          <span class="chip">Lima <button type="button" class="chip-close">&times;</button></span>
+          <button type="button" class="chip chip-add">+ filtros</button>
+        </div>
+      </section>
+
+      <!-- Pestañas de categoría -->
+      <div class="tabs-bar">
+        <span class="tab active">Prácticas</span>
+        <span class="tab-divider">|</span>
+        <span class="tab">Primer Empleo</span>
+        <span class="tab-divider">|</span>
+        <span class="tab">Eventos</span>
+      </div>
+
+      <!-- Tarjeta de oferta -->
+      <article class="card">
+        <h2 class="card-title">Practicante Pre-Profesional de Analista de Datos (Data Analytics)</h2>
+        <p class="card-meta">Empresa: Desconocido &bull; Presencial</p>
+        <p class="card-meta">Lima, Chorrillos</p>
+
+        <ul class="req-list">
+          <li><span class="req-x">&#10005;</span> Estudiante de 4to ciclo</li>
+          <li><span class="req-x">&#10005;</span> Excel Básico</li>
+          <li><span class="req-x">&#10005;</span> Inglés Avanzado</li>
+        </ul>
+
+        <div class="card-footer">
+          <span class="deadline">Cierra en 2 semanas</span>
+          <button type="button" class="btn-accent">Enviar CV</button>
+        </div>
+      </article>
+
+      <!-- Tarjeta de charla / evento -->
+      <article class="card">
+        <p class="event-line"><strong>Charla:</strong> Tu primer Empleo</p>
+        <p class="event-line"><strong>Lugar:</strong> UPC San Miguel</p>
+        <p class="event-line"><strong>¿Cuándo?:</strong> Jueves &bull; Presencial</p>
+        <div class="card-footer right-only">
+          <button type="button" class="btn-accent">Apuntarme</button>
+        </div>
+      </article>
+    </main>
+
+    <!-- Navegación inferior enlazada -->
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <a href="./index.html" class="nav-link active">Inicio</a>
+      <span class="nav-divider">|</span>
+      <a href="./profesionales.html" class="nav-link">Buscar</a>
+      <span class="nav-divider">|</span>
+      <a href="./cambio.html" class="nav-link">Guardados</a>
+      <span class="nav-divider">|</span>
+      <a href="./cambio.html" class="nav-link">Perfil</a>
+    </nav>
+  </div>
+</body>
+</html>
