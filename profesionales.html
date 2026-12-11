@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Comparar ofertas</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Barra superior con retroceso -->
+    <header class="top-bar">
+      <a href="./index.html" class="back-link">&larr; Comparar ofertas</a>
+    </header>
+
+    <main class="content">
+      <!-- Panel de criterios editables -->
+      <section class="criteria-section">
+        <h1 class="section-heading">Criterios</h1>
+        <div class="filters-row">
+          <span class="chip">Sueldo: 1200</span>
+          <span class="chip">Modalidad: Presencial</span>
+        </div>
+        <div class="filters-row">
+          <span class="chip">Ubicación: Lima</span>
+          <button type="button" class="circle-add" aria-label="Añadir criterio">+</button>
+        </div>
+      </section>
+
+      <!-- Tabla comparativa -->
+      <section class="comparison-section">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th>Analista</th>
+              <th>Junior</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="row-label">Sueldo</td>
+              <td class="check">&#10003;</td>
+              <td class="check">&#10003;</td>
+            </tr>
+            <tr>
+              <td class="row-label">Modalidad</td>
+              <td class="cross">&#10005;</td>
+              <td class="check">&#10003;</td>
+            </tr>
+            <tr>
+              <td class="row-label">Ubicación</td>
+              <td class="check">&#10003;</td>
+              <td class="cross">&#10005;</td>
+            </tr>
+            <tr>
+              <td class="row-label">Recomendado</td>
+              <td>Medio</td>
+              <td>Medio</td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><button type="button" class="btn-accent btn-sm">Postular</button></td>
+              <td><button type="button" class="btn-accent btn-sm">Postular</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Recomendación explicable -->
+      <section class="card">
+        <h2 class="section-heading">Recomendado para ti:</h2>
+        <p class="rec-title">Practicante Profesional</p>
+        <p class="card-meta">Presencial - 2000 soles</p>
+        <p class="ai-quote">"Coincide con tus intereses"</p>
+        <div class="card-footer right-only">
+          <button type="button" class="btn-accent">Me interesa</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Navegación inferior enlazada -->
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <a href="./index.html" class="nav-link">Inicio</a>
+      <span class="nav-divider">|</span>
+      <a href="./index.html" class="nav-link">Buscar</a>
+      <span class="nav-divider">|</span>
+      <a href="./profesionales.html" class="nav-link active">Comparar</a>
+      <span class="nav-divider">|</span>
+      <a href="./cambio.html" class="nav-link">Perfil</a>
+    </nav>
+  </div>
+</body>
+</html>
