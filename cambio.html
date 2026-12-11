@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Ayuda con CV</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Barra superior con retroceso -->
+    <header class="top-bar">
+      <a href="./profesionales.html" class="back-link">&larr; Ayuda con CV</a>
+    </header>
+
+    <main class="content">
+      <!-- Meta y barra de compatibilidad -->
+      <section class="cv-meta">
+        <p class="meta-line"><strong>Meta:</strong> Analista de datos (Tech)</p>
+        <div class="compat-row">
+          <span><strong>Compatibilidad:</strong></span>
+          <div class="progress-blocks" aria-label="60%">
+            <span class="block filled"></span>
+            <span class="block filled"></span>
+            <span class="block filled"></span>
+            <span class="block"></span>
+            <span class="block"></span>
+          </div>
+          <span class="percent">60%</span>
+        </div>
+
+        <p class="faltantes-title">Faltantes:</p>
+        <ul class="missing-list">
+          <li><span class="req-x">&#10005;</span> SQL</li>
+          <li><span class="req-x">&#10005;</span> Oracle</li>
+          <li><span class="req-x">&#10005;</span> Power BI</li>
+        </ul>
+      </section>
+
+      <!-- Sugerencia generativa de IA (Antes y después) -->
+      <section class="card">
+        <h2 class="section-heading">Sugerencia:</h2>
+
+        <blockquote class="cv-quote before">
+          "Coordiné inventarios y reportes semanales del almacén"
+        </blockquote>
+
+        <div class="replace-indicator">
+          <span>Reemplazar</span>
+          <span class="arrow-down">&darr;</span>
+        </div>
+
+        <blockquote class="cv-quote after">
+          "Analicé datos de inventario y elaboré reportes semanales para la toma de decisiones"
+        </blockquote>
+
+        <div class="action-buttons">
+          <button type="button" class="btn-accent">Aceptar</button>
+          <button type="button" class="btn-secondary">Editar</button>
+          <button type="button" class="btn-outline">Rechazar</button>
+        </div>
+
+        <div class="reset-row">
+          <button type="button" class="reset-btn">&#8635; Reestablecer</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Navegación inferior enlazada -->
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <a href="./index.html" class="nav-link">Inicio</a>
+      <span class="nav-divider">|</span>
+      <a href="./profesionales.html" class="nav-link">Ruta</a>
+      <span class="nav-divider">|</span>
+      <a href="./cambio.html" class="nav-link active">Mi CV</a>
+      <span class="nav-divider">|</span>
+      <a href="./index.html" class="nav-link">Perfil</a>
+    </nav>
+  </div>
+</body>
+</html>
